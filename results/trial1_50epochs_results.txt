@@ -1,0 +1,83 @@
+================================================================================
+PART 5: TRAINING THE SNN MODEL
+================================================================================
+
+--------------------------------------------------------------------------------
+5.1 Training Configuration
+--------------------------------------------------------------------------------
+
+Training hyperparameters:
+  Number of epochs: 50
+  Batch size: 64
+  Learning rate: 0.001
+
+Loss function: MSE
+Optimizer: Adam
+LR Scheduler: ReduceLROnPlateau
+
+--------------------------------------------------------------------------------
+5.2 Creating Data Loaders
+--------------------------------------------------------------------------------
+
+Training batches: 92
+Test batches: 23
+
+--------------------------------------------------------------------------------
+5.3 Training Loop
+--------------------------------------------------------------------------------
+
+Starting training...
+--------------------------------------------------------------------------------
+Epoch [  1/50] | Train Loss: 0.210995 | Test Loss: 0.012639 | Test R²: -0.0407
+Epoch [  5/50] | Train Loss: 0.015304 | Test Loss: 0.014266 | Test R²: -0.1757
+Epoch [ 10/50] | Train Loss: 0.007396 | Test Loss: 0.007127 | Test R²: 0.4126
+Epoch [ 15/50] | Train Loss: 0.005685 | Test Loss: 0.005589 | Test R²: 0.5394
+Epoch [ 20/50] | Train Loss: 0.005118 | Test Loss: 0.005282 | Test R²: 0.5647
+Epoch [ 25/50] | Train Loss: 0.005511 | Test Loss: 0.005673 | Test R²: 0.5325
+Epoch [ 30/50] | Train Loss: 0.004800 | Test Loss: 0.005586 | Test R²: 0.5396
+Epoch [ 35/50] | Train Loss: 0.004826 | Test Loss: 0.005387 | Test R²: 0.5558
+Epoch [ 40/50] | Train Loss: 0.004682 | Test Loss: 0.005362 | Test R²: 0.5580
+Epoch [ 45/50] | Train Loss: 0.004628 | Test Loss: 0.005114 | Test R²: 0.5783
+Epoch [ 50/50] | Train Loss: 0.004622 | Test Loss: 0.004968 | Test R²: 0.5905
+
+✓ Training completed!
+
+--------------------------------------------------------------------------------
+5.4 Training History Visualization
+--------------------------------------------------------------------------------
+
+✓ Training history plots displayed
+
+--------------------------------------------------------------------------------
+5.5 Final Model Evaluation
+--------------------------------------------------------------------------------
+
+================================================================================
+FINAL MODEL PERFORMANCE METRICS (on original scale)
+================================================================================
+
+Mean Squared Error (MSE):  0.692486
+Root Mean Squared Error (RMSE): 0.832157
+Mean Absolute Error (MAE): 0.651887
+R² Score: 0.590480
+
+Baseline comparison:
+  Mean CO(GT) value: 1.950
+  Std CO(GT) value: 1.300
+  MAE as % of mean: 33.44%
+
+--------------------------------------------------------------------------------
+5.6 Prediction Visualization
+--------------------------------------------------------------------------------
+
+✓ Model evaluation plots displayed
+
+--------------------------------------------------------------------------------
+5.7 Analyzing Spiking Activity in Hidden Layers
+--------------------------------------------------------------------------------
+
+Spike rates:
+  Hidden Layer 1: 0.0882 (proportion of neurons spiking)
+  Hidden Layer 2: 0.1072 (proportion of neurons spiking)
+
+✓ Spiking activity plots displayed
